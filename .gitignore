@@ -1,0 +1,33 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Node / Cypress
+node_modules/
+cypress/videos/
+cypress/screenshots/
+
+# Logs & Test Outputs
+logs/
+screenshots/
+test-output/
+
+# Local credentials (never commit secrets)
+src/main/resources/local.properties
+.env
+
+# OS
+.DS_Store

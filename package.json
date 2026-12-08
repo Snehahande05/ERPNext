@@ -1,0 +1,11 @@
+{
+  "name": "erpnext-stqa-cypress",
+  "version": "1.0.0",
+  "description": "Cypress E2E Automation for ERPNext STQA Project",
+  "scripts": {
+    "test:cypress": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
