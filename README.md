@@ -114,3 +114,5 @@ jmeter -n -t jmeter/LoadTest_3.jmx -l jmeter/results_load3.csv
 2. Public ERPNext demos do not expose unrestricted admin credentials, so authenticated module tests (`TC02`, `TC04`, `TC05`, `TC06`) are skipped when `ERPNEXT_EMAIL` / `ERPNEXT_PASSWORD` are not set.
 3. Apache JMeter CLI is not installed on this macOS machine; `.jmx` plans are provided and XML-validated.
 4. Jenkins execution was not run locally because no Jenkins server is configured.
+
+Jenkins Poll SCM integration test
