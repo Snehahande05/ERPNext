@@ -6,6 +6,8 @@ This project is an automated Software Testing and Quality Assurance framework fo
 
 It combines UI automation, functional testing, performance-test planning, test documentation, and Continuous Integration using industry-standard tools.
 
+**Deployed Link :- https://erpnext-stqa-dashboard.onrender.com/**
+
 **Application Under Test (AUT):**
 - Original assigned URL: https://demo.erpnext.com/
 - Alternative demo URL used: https://erpnext-demo.frappe.cloud/login
