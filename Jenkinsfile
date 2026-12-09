@@ -29,7 +29,7 @@ pipeline {
     post {
         always {
             archiveArtifacts artifacts: 'test-output/**, logs/**, screenshots/**', allowEmptyArchive: true
-            junit allowEmptyResults: true, testResults: 'target/surefire-reports/TEST-*.xml'
+            junit allowEmptyResults: false, testResults: 'target/surefire-reports/TEST-*.xml'
         }
         success {
             echo 'ERPNext STQA Selenium Suite completed without failures.'

@@ -130,10 +130,10 @@ npx cypress install
 npm run test:cypress
 ```
 
-**Last confirmed Cypress result:**
-- Tests passed: 1
-- Tests failed: 0
-- Video recording generated: `cypress/videos/erpnext_login.cy.js.mp4`
+**Latest verified Cypress result:**
+- **Status:** PASSED (1 passed, 0 failed, 0 skipped)
+- **Environment:** Cypress 13.17.0, Electron 118 (headless)
+- **Video evidence:** `cypress/videos/erpnext_login.cy.js.mp4`
 
 ## 7. Performance Testing – Apache JMeter
 
@@ -239,20 +239,6 @@ Deployment should happen only after the required build and test checks pass.
 
 ## 11. Known Limitations
 
-1. The originally assigned ERPNext demo URL returned HTTP 502 during testing.
-2. Authenticated Selenium tests require valid demo credentials.
-3. Four Selenium test scenarios were skipped in the last confirmed run.
-4. JMeter test plans have been created and validated, but actual load execution is pending.
-5. The Jenkins CI pipeline is verified; the CD deployment stage remains to be implemented and tested.
-
-## 12. Conclusion
-
-This project demonstrates a multi-tool software testing framework combining Selenium, TestNG, Maven, Cypress, JMeter, Excel-based test documentation, and Jenkins.
-
-The Selenium and Cypress test executions have been verified, and Jenkins has successfully automated the build and test workflow.
-
-## 11. Known Limitations
-
 1. The originally assigned URL `https://demo.erpnext.com/` returned HTTP 502 Bad Gateway. The alternative ERPNext demo environment was used.
 2. Authenticated Selenium tests require valid demo credentials through `ERPNEXT_EMAIL` and `ERPNEXT_PASSWORD`.
 3. Four Selenium scenarios were skipped in the last confirmed execution because credentials were not configured.
@@ -264,6 +250,6 @@ The Selenium and Cypress test executions have been verified, and Jenkins has suc
 
 This project demonstrates a multi-tool STQA automation framework using Selenium, TestNG, Maven, Cypress, Apache JMeter, Excel-based test documentation, and Jenkins.
 
-The Selenium and Cypress test executions have been verified, and Jenkins has successfully automated the build and testing workflow.
+Selenium has recorded results (2 passed, 4 skipped, 0 failed), Cypress has passed (1 passed, 0 failed), JMeter plans are XML-validated with execution pending, and Jenkins Historical Build #4 is recorded as SUCCESS.
 
 The next extension is to configure an authorized deployment target, implement the Jenkins deployment stage, and verify the complete CI/CD workflow.
