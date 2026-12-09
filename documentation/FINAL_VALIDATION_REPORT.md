@@ -12,7 +12,7 @@
 | `npm run test:cypress` | **BLOCKED** | Cypress 13.17.0 Electron binary fails on macOS 26.1 ARM64 (`bad option: --no-sandbox`) |
 | `xmllint --noout jmeter/LoadTest_1..3.jmx` | **PASS** | JMeter 5.6.3 installation & XML validation complete; actual load execution NOT EXECUTED |
 | `cd dashboard && npm run build` | **PASS** | Production build outputs to `dashboard/dist/` |
-| Jenkins CI (`Jenkinsfile`) | **Historical PASS** | Configuration updated (`allowEmptyResults: false`); historical Build #3 SUCCESS; no new build claimed |
+| Jenkins CI (`Jenkinsfile`, 9 Dec 2026) | **Build #6 SUCCESS** | Job `ERPNext-STQA-Pipeline` (commit `e152f5c`): 6 tests (2 passed, 4 skipped due to unset `ERPNEXT_EMAIL`/`ERPNEXT_PASSWORD`, 0 failed, 3.3s). Archived `automation.log`, `ExtentReport.html`, 2 screenshots. Historical Build #4 retained. |
 
 ## 3. Evidence & Artifact Paths
 - Extent Report: `test-output/ExtentReport.html`

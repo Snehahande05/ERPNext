@@ -70,7 +70,7 @@ export default function App() {
           <div className="topbar-right">
             <span className="pill pill-verified">Selenium: 2 Passed, 4 Skipped</span>
             <span className="pill pill-verified">Cypress: 1 Passed</span>
-            <span className="pill pill-info">Jenkins: Historical Build #4</span>
+            <span className="pill pill-info">Jenkins: Build #6 SUCCESS</span>
           </div>
         </header>
 
@@ -104,9 +104,9 @@ export default function App() {
                   <div className="metric-sub">Execution pending auth</div>
                 </div>
                 <div className="metric-card">
-                  <div className="metric-label">Jenkins Historical Build</div>
-                  <div className="metric-value">#4</div>
-                  <div className="metric-sub">SUCCESS (2 pass, 4 skip)</div>
+                  <div className="metric-label">Jenkins Latest Build</div>
+                  <div className="metric-value">#6</div>
+                  <div className="metric-sub">SUCCESS (2 pass, 4 skip, 3.3s)</div>
                 </div>
               </div>
 
@@ -162,8 +162,8 @@ export default function App() {
                       </tr>
                       <tr>
                         <td><strong>Jenkins CI (v2.580.3)</strong></td>
-                        <td><span className="status-badge status-pass">Historical Build #4 SUCCESS</span></td>
-                        <td>Port 8080, 2 passed, 4 skipped, JUnit &amp; Extent archived</td>
+                        <td><span className="status-badge status-pass">Build #6 SUCCESS (9 Dec 2026)</span></td>
+                        <td>Commit e152f5c, 2 passed, 4 skipped, 3.3s (Historical Build #4 retained)</td>
                       </tr>
                     </tbody>
                   </table>
@@ -276,9 +276,10 @@ export default function App() {
                 <table>
                   <tbody>
                     <tr><th>Job Name</th><td><code>ERPNext-STQA-Pipeline</code></td></tr>
-                    <tr><th>Historical Build</th><td>Build #4 — <span className="status-badge status-pass">SUCCESS</span> (historical evidence)</td></tr>
-                    <tr><th>Recorded Tests</th><td>6 total: 2 passed, 4 skipped, 0 failed</td></tr>
-                    <tr><th>Archived Artifacts</th><td>JUnit XML, <code>automation.log</code>, <code>ExtentReport.html</code></td></tr>
+                    <tr><th>Latest Build (9 Dec 2026)</th><td>Build #6 — <span className="status-badge status-pass">SUCCESS</span> (commit <code>e152f5c</code>, 3.3s)</td></tr>
+                    <tr><th>Historical Evidence</th><td>Build #4 — SUCCESS (retained)</td></tr>
+                    <tr><th>Recorded Tests</th><td>6 total: 2 passed, 4 skipped (requires <code>ERPNEXT_EMAIL</code> / <code>ERPNEXT_PASSWORD</code>), 0 failed</td></tr>
+                    <tr><th>Archived Artifacts</th><td>JUnit XML, <code>automation.log</code>, <code>ExtentReport.html</code>, 2 screenshots</td></tr>
                   </tbody>
                 </table>
               </div>

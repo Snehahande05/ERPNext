@@ -250,6 +250,6 @@ Deployment should happen only after the required build and test checks pass.
 
 This project demonstrates a multi-tool STQA automation framework using Selenium, TestNG, Maven, Cypress, Apache JMeter, Excel-based test documentation, and Jenkins.
 
-Selenium has recorded results (2 passed, 4 skipped, 0 failed), Cypress has passed (1 passed, 0 failed), JMeter plans are XML-validated with execution pending, and Jenkins Historical Build #4 is recorded as SUCCESS.
+Selenium has recorded results (2 passed, 4 skipped, 0 failed), Cypress has passed (1 passed, 0 failed), JMeter plans are XML-validated with execution pending, and Jenkins Build #6 (`ERPNext-STQA-Pipeline`, commit `e152f5c`, 9 Dec 2026) succeeded with 2 passed, 4 skipped, and 0 failed (historical Build #4 retained).
 
 The next extension is to configure an authorized deployment target, implement the Jenkins deployment stage, and verify the complete CI/CD workflow.
